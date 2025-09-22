@@ -1,0 +1,24 @@
+#include <stdio>
+
+int main()
+{
+int input, run;
+
+for(run = 0; run <= 10; run++)
+{
+printf("Enter a integer: ");
+scanf("%d", %input);
+if(input%2 == 0)
+{
+printf("Your integer is even ");
+}
+else if(input%2 != 0)
+{
+printf("Your integer is odd");
+}
+else
+{
+printf("Please input an integer");
+}
+}
+}
